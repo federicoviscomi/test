@@ -1,0 +1,9 @@
+FROM python:3.12-slim
+
+WORKDIR /app
+
+RUN pip install pymongo
+
+COPY check_mongo.py .
+
+CMD ["python", "check_mongo.py"]
